@@ -1,0 +1,116 @@
+:root {
+  --primary: #2a5298;
+  --secondary: #1e3c72;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, var(--secondary), var(--primary) 85%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 32px 16px;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 36px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 3px;
+  font-size: 17px;
+}
+
+.search-bar button {
+  padding: 10px 18px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-bar button[disabled] {
+  background: #888;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: #fff;
+  box-shadow: 0 2px 8px #0001, 0 4px 24px #0001;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.book-card img {
+  width: 100%;
+  max-width: 150px;
+  height: 220px;
+  object-fit: cover;
+  margin-top: 12px;
+  border-radius: 3px;
+  background: #ececec;
+}
+
+.book-info {
+  padding: 12px 10px 16px 10px;
+}
+
+.book-info h2 {
+  font-size: 16px;
+  margin: 8px 0 4px 0;
+  color: var(--secondary);
+}
+
+.book-info p {
+  font-size: 14px;
+  margin: 0;
+  color: #555;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .container {
+    padding: 16px 4px;
+  }
+  .search-bar input, .search-bar button {
+    font-size: 15px;
+    padding: 8px;
+  }
+  .books-grid {
+    gap: 12px;
+  }
+  .book-card img {
+    max-width: 120px;
+    height: 160px;
+  }
+}
+
